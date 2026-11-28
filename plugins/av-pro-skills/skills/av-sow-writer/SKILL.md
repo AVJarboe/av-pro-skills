@@ -21,8 +21,9 @@ and project. Use the names they give you.
 
 Write what the source says. If the source does not say it, leave it out.
 Never invent a quantity, size, color, specification, connection or
-responsibility, and never guess to fill a gap. A shorter SOW that is all
-true is the goal.
+responsibility, and never guess to fill a gap. Where the source contradicts
+itself, use the stated quantity and leave the conflicting detail out. A
+shorter SOW that is all true is the goal.
 
 ## Step 1: Read the source
 

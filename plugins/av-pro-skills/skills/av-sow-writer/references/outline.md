@@ -72,7 +72,8 @@ order of the source. Each room has the parts below, in this order.
 
 ### 1. Description
 
-Plain prose that walks the reader through the finished room, so that
+Under the bold label "**Description**", plain prose that walks the reader
+through the finished room, so that
 someone who has never seen the proposal can picture it and knows what each
 part is for.
 

@@ -24,8 +24,8 @@ Considerations narrative are prose. They are what a client actually reads.
 - Third person, future tense: "`<Company>` will install", "A ceiling
   microphone will pick up", "The existing display will remain".
 - Organize a room's Description by place in the room, front to back or
-  wall, table, ceiling, equipment location. Pair each thing with its
-  purpose in the same sentence.
+  wall, table, ceiling, equipment location. Pair each thing with its purpose in the same sentence.
+ 
 - Plain words a facilities manager would use. Use a technical term only
   when the client will meet it again, and say what it means the first time.
 - Describe equipment generically: "a 75-inch display", "a ceiling
@@ -178,6 +178,6 @@ These words hide scope. Do not use them. Say the specific thing instead.
   and "touch controller" for the same device.
 - Capitalize proper names and sentence starts only: "ceiling array
   microphone", not "Ceiling Array Microphone".
-- Plain punctuation: commas, periods and parentheses. No dashes used as
-  punctuation, no exclamation marks.
+- Plain punctuation. No dashes used as punctuation inside a sentence and no
+  exclamation marks.
 - Direct and factual. No sales language.

@@ -38,8 +38,9 @@ narrowly: "Client IT will give us the ports" assigns switch ports to Client
 IT, and nothing else.
 
 - **Task:** one task per row, specific to this project.
-- **Responsible:** `<Company>`, Client, Client IT, Electrician, or the named
-  trade.
+- **Responsible:** `<Company>`, the client, the client's IT staff, the
+  electrician or the named trade. Use the names the source uses ("City",
+  "City IT") and keep them the same throughout.
 - **Needed by:** only when the source gives the timing, or when the task
   plainly has to come first, such as power at a display before the display
   is installed. Otherwise blank.
@@ -75,8 +76,8 @@ then add the standard lines below that fit this project:
    installation.
 3. Work will take place during normal weekday working hours.
 4. Ceilings at device locations are accessible.
-5. The equipment list may change after notice to proceed if a site visit
-   finds different device locations or cable routes.
+5. The equipment list will be revised if a site visit after notice to
+   proceed finds different device locations or cable routes.
 
 ## Exclusions
 
