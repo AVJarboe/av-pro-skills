@@ -2,8 +2,8 @@
 
 Writes the scope of work (SOW) an AV integrator attaches to a proposal.
 
-Give it a proposal or equipment list grouped by room, your company name and
-the client. It returns:
+Give it a bill of materials, proposal or equipment list and your company
+name. It returns:
 
 - an executive summary in plain language
 - for each room, in the proposal's own order: a short description a client
@@ -14,11 +14,10 @@ the client. It returns:
 - infrastructure considerations: what the rooms need from the building, and
   a table of who provides the power, network and other surrounding work
 - assumptions and exclusions
-- a separate list of open questions for anything the source did not say
 
-It will not invent quantities, specifications or responsibilities. What it
-cannot find, it asks about. It can also check an existing SOW against the
-same rules.
+It writes what the source says and leaves out what it does not. It will not
+invent quantities, specifications, connections or responsibilities. It can
+also check an existing SOW against the same rules.
 
 ## What is in the folder
 
@@ -192,26 +191,7 @@ The client's IT team runs the network and will provide the network switch ports 
 
 ---
 
-**Open questions**
-
-These are not part of the SOW. Each answer could change the scope, the price or who does the work.
-
-1. **Room 204 and Microsoft Teams.** The client wants both rooms to run Teams the same way, but the proposal names Microsoft Teams Rooms only for Room 201. For Room 204 it lists a video bar with no platform stated and a client computer. Is Room 204 meant to be a Teams Rooms room? If so, what platform does the video bar run, is the client computer a Teams Rooms computer, and does Room 204 need a touch controller like Room 201?
-2. **Room 204 video bar.** What is built into the video bar (camera, microphones, loudspeakers), and what is its field of view? How do the video bar and the client computer connect to each other and to the display?
-3. **Wireless presentation receivers.** In each room, what does the receiver connect to (the display, the video bar or the computer), and where is it mounted?
-4. **Existing HDMI cable in Room 201.** What does the cable at the table connect to at its other end, and should it connect to the new system?
-5. **Room 201 audio.** Which loudspeakers will carry call audio, the video bar's or the four ceiling loudspeakers? How do the ceiling microphone, audio processor, amplifier and video bar connect? Where does the amplifier mount, and what are its power per channel and output type and the loudspeakers' power or tap setting?
-6. **Network.** How many ports are needed, and do they need PoE or PoE+ at a stated wattage? Who runs network cable from the client's switch to each device location, and who sets the network addresses and network segments for the AV devices, including the Dante network audio devices?
-7. **Teams licenses and accounts.** Who provides the Microsoft Teams Rooms licenses and room accounts, and who signs the room systems in?
-8. **Setup and programming.** The proposal lists no configuration work. Is Maple Fork AV setting up the audio processor, the Teams Rooms system and the wireless presentation receivers, and is any training or handover included?
-9. **Returning the 55-inch display from Room 201.** Who takes it down, when, and where in the building should it go?
-
-**Lines to review**
-
-These assumptions and exclusions came from the standard typical lines, not from the proposal or the sales notes. Keep or strike each one.
-
-- Assumptions 1, 2, 3 and 4.
-- Exclusions 1, 2, 3, 4 and 5. Exclusion 3 also covers the wall backing for the 75-inch display mount, exclusion 4 covers patching and painting where the 55-inch display comes off the wall, and exclusion 2 matters if the Room 204 computer needs Teams software.
+The assumptions and exclusions above are standard lines. Edit them to suit the job.
 
 ---
 

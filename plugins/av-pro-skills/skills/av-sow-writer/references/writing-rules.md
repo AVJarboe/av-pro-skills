@@ -11,8 +11,8 @@
    allowed. Model numbers and part numbers never appear.
 3. Rooms, subsections and items follow the source's order and names, so the
    SOW can be checked against the proposal line by line.
-4. State only what the source or the user states. Gaps go in the open
-   questions.
+4. State only what the source or the user states. What the source does not
+   say is left out.
 5. No vague scope words (see "Words that cause disputes").
 
 ## Narrative sections
@@ -89,7 +89,7 @@ Examples of the form:
 ```
 
 If the source is unclear whether an owner's item is mounted by the company
-or only connected, use **Connect** and ask in the open questions.
+or only connected, use **Connect**.
 
 ### Cable and materials
 
@@ -160,7 +160,7 @@ These words hide scope. Do not use them. Say the specific thing instead.
 - "Existing" means already installed in the room. "Owner furnished" means
   the owner supplies an item that is new to the room. An item is one or the
   other, not both. If the source calls an item both ("existing owner
-  furnished"), treat it as existing and confirm in the open questions.
+  furnished"), treat it as existing.
 - When the source says a new item replaces an old one, say so in the new
   item, including where the old one goes if the source says. Add a separate
   **Remove** item only when the source lists the removal on its own line.

@@ -1,7 +1,7 @@
 # Specifications to state, by equipment type
 
 State each specification the source gives. A specification the source does
-not give goes in the open questions list, not in the SOW.
+not give is left out.
 
 | Equipment | State these |
 |---|---|

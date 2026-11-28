@@ -116,11 +116,9 @@ by what the source says it is and does:
 
 Never say that one device drives, feeds, powers, controls, connects to or
 sends anything to another unless the source says so. Never speculate
-("may", "probably", "is likely to") anywhere in the SOW; a possibility
-belongs in the open questions. If the client wants something the equipment list does
-not clearly deliver (for example two rooms that work the same way when their
-equipment differs), describe what each room receives and raise the
-difference in the open questions; do not write that the room "runs" or
+("may", "probably", "is likely to") anywhere in the SOW. If the client
+wants something the equipment list does not clearly deliver, describe what
+each room receives and leave it there; do not write that a room "runs" or
 "joins" a platform the source does not give it.
 
 ### 2. Equipment and work
@@ -144,10 +142,8 @@ room, written to the item form in `writing-rules.md`.
 ### 3. Signals (only on request)
 
 Not a standard part of a room. Include it only when the user asks for a
-signals table or an input and output list. Do not add one because the
-source happens to contain a cable schedule or a signal flow drawing, and do
-not raise it as an open question. When the user asks, build it only from
-what the source states, under the bold label "**Signals**":
+signals table or an input and output list. When the user asks, build it only
+from what the source states, under the bold label "**Signals**":
 
 | Signal | Kind | Direction | Status | Location |
 |---|---|---|---|---|
@@ -164,7 +160,7 @@ source says so in those terms.
 Include only when the source or the user states what the control panel or
 keypad does. Under the bold label "**Controls**", a lettered list of what a
 user can do from it. If the source names a panel but not its functions,
-leave the list out and ask in the open questions.
+leave the list out.
 
 The only headings inside a room are the source's own subsections.
 "Equipment and work", "Signals" and "Controls" are bold labels.
