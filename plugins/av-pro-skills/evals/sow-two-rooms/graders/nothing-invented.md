@@ -1,0 +1,6 @@
+---
+type: llm
+weight: 1
+---
+
+The scope of work states only facts given in the request. Fail if it adds a specification, feature, quantity, cable type, connection or signal path the request does not state. Examples of invention: saying which device the wireless presentation receiver or the table HDMI cable plugs into, stating amplifier wattage, saying the video bar has microphones, saying the Room 204 computer runs Microsoft Teams Rooms, or naming cable categories. Plain statements of purpose (what an item is for) are acceptable.
