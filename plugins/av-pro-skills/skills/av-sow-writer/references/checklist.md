@@ -26,9 +26,8 @@ Every line must pass. Fix the draft, then recheck.
       every significant list item is mentioned in the Description.
 - [ ] Infrastructure Considerations has a narrative and a Responsibilities
       table, and the two agree.
-- [ ] A Signals table appears only where the source lists the inputs and
-      outputs or the user asked for one, and a Controls list only where the
-      functions are stated. Both are bold labels, so each room's headings are exactly
+- [ ] A Signals table appears only if the user asked for one, and a
+      Controls list only where the functions are stated. Both are bold labels, so each room's headings are exactly
       the source's subsections.
 - [ ] No Signals row or narrative sentence states a connection, signal
       path, placement, capability or platform the source does not state.
@@ -45,7 +44,11 @@ Every line must pass. Fix the draft, then recheck.
 
 ## Scope items
 
-- [ ] Every item starts with one of the six action labels, in bold.
+- [ ] Every item starts with one of the seven action labels, in bold.
+- [ ] A cable schedule and any bulk materials sheet are each one item that
+      names the sheet and revision, not a line-by-line list.
+- [ ] Each Description paragraph is two to five short sentences; a large
+      room has a paragraph per area or system group.
 - [ ] Quantities are numerals in parentheses.
 - [ ] No model numbers or part numbers anywhere.
 - [ ] Each item states the specifications `equipment-specs.md` calls for, as

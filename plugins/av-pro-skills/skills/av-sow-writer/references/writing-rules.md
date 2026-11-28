@@ -35,7 +35,11 @@ Considerations narrative are prose. They are what a client actually reads.
 - The narrative explains what the list contains. It never contains anything
   the list and the source do not. No connections, signal paths, placements
   or capabilities the source does not state.
-- Two to five sentences per paragraph. A small room needs one paragraph.
+- Two to five sentences per paragraph. A small room needs one paragraph; a
+  large room needs one per area or system group. Keep sentences short: no
+  more than three devices named in one sentence.
+- A banned word that appears in the source's own text may be quoted from the
+  source, not adopted as the SOW's wording.
 
 Example of the form (invented room; do not reuse its details):
 
@@ -67,7 +71,8 @@ Use exactly these, in bold:
 | Label | Meaning |
 |---|---|
 | **Furnish and install** | `<Company>` supplies the item and installs it |
-| **Install** | The owner supplies the item, `<Company>` installs it. Mark it OFE |
+| **Install** | The owner supplies the item, `<Company>` mounts or places it and connects it. Mark it OFE |
+| **Connect** | The item is the owner's or existing and is in place or placed by others. `<Company>` connects and terminates it only. Use this when the source says "integrate only", "terminate only" or similar |
 | **Re-use** | An existing item stays in place and in service |
 | **Relocate** | An existing item moves. Say from where to where |
 | **Remove** | An existing item comes out. Say where it goes afterwards |
@@ -79,8 +84,28 @@ Examples of the form:
 1. **Furnish and install** (1) black, 86-inch, 3840x2160, 16:9 commercial display rated for 16 hours a day, on a fixed wall mount. Replaces the existing projector and screen.
 2. **Furnish and install** (2) white, 24"x24" ceiling array microphones with built-in echo cancellation.
 3. **Install** (1) owner furnished (OFE) computer behind the display.
-4. **Remove** the existing ceiling projector and return it to the client.
+4. **Connect** (1) OFE cable television receiver in the equipment rack.
+5. **Remove** the existing ceiling projector and return it to the client.
 ```
+
+If the source is unclear whether an owner's item is mounted by the company
+or only connected, use **Connect** and ask in the open questions.
+
+### Cable and materials
+
+A SOW names the cabling scope; it does not reprint the schedule.
+
+- A cable schedule becomes one item: "**Furnish and install** the (98)
+  cable runs listed in the cable schedule, Rev A", with the count by signal
+  type if the schedule gives it, and any labeling or rating requirement the
+  schedule states.
+- A sheet of bulk cable, connectors, labels, fasteners or other installation
+  materials becomes one item: "**Furnish and install** the cable,
+  connectors and installation materials listed in <sheet name, revision>."
+- Name the sheet and revision exactly, so the item can be checked.
+- Installation requirements those sheets state (plenum rating, firestopping,
+  support spacing, labeling) go in Infrastructure Considerations, not in a
+  list of twenty items.
 
 ## Matching the source
 
@@ -134,7 +159,8 @@ These words hide scope. Do not use them. Say the specific thing instead.
 
 - "Existing" means already installed in the room. "Owner furnished" means
   the owner supplies an item that is new to the room. An item is one or the
-  other, not both.
+  other, not both. If the source calls an item both ("existing owner
+  furnished"), treat it as existing and confirm in the open questions.
 - When the source says a new item replaces an old one, say so in the new
   item, including where the old one goes if the source says. Add a separate
   **Remove** item only when the source lists the removal on its own line.

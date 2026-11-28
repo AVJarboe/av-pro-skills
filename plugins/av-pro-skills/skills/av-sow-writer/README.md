@@ -9,7 +9,8 @@ the client. It returns:
 - for each room, in the proposal's own order: a short description a client
   can read straight through, then a numbered equipment and work list in
   which every item starts with a clear action label (Furnish and install,
-  Install, Re-use, Relocate, Remove, Configure) and has no model numbers
+  Install, Connect, Re-use, Relocate, Remove, Configure) and has no model
+  numbers
 - infrastructure considerations: what the rooms need from the building, and
   a table of who provides the power, network and other surrounding work
 - assumptions and exclusions

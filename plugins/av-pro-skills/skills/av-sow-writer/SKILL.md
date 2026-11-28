@@ -22,8 +22,12 @@ You need:
    will:".
 2. **Client and project.** Client name, site or building, and what the
    client wants to be able to do when the work is finished.
-3. **The source.** A proposal, equipment list or room notes, grouped by room
-   or location. This sets the room order and the subsection names.
+3. **The source.** A proposal, equipment list, bill of materials or room
+   notes, grouped by room or location. This sets the room order and the
+   subsection names. A source for one large room grouped by system (video,
+   audio, control) is one room with those system groups as its subsections.
+   Read every sheet of a workbook, including cable schedules and materials
+   lists.
 4. **New, existing and owner furnished.** Which items the company supplies,
    which existing items are re-used, moved or removed, and which the owner
    supplies.
@@ -61,7 +65,8 @@ reorder, merge or rename anything in it.
 ## Step 3: Write
 
 - `references/writing-rules.md`: how to write the narrative, the item form,
-  the six action labels, the words to avoid, and style.
+  the seven action labels, how to handle cable and materials sheets, the
+  words to avoid, and style.
 - `references/equipment-specs.md`: which specifications each kind of
   equipment needs in the list.
 - `references/responsibilities.md`: how to build Infrastructure

@@ -11,7 +11,7 @@ Scope of Work
     <Room or location 1, named as in the source>
       Description                    (narrative paragraphs)
       Equipment and work             (numbered list under the source's subsections)
-      Signals table                  (optional; only when stated or asked for)
+      Signals table                  (only when the user asks for one)
       Controls list                  (only when functions are stated)
     <Room or location 2>
       ...
@@ -72,9 +72,17 @@ order of the source. Each room has the parts below, in this order.
 
 ### 1. Description
 
-One to three paragraphs of plain prose that walk the reader through the
-finished room, so that someone who has never seen the proposal can picture
-it and knows what each part is for.
+Plain prose that walks the reader through the finished room, so that
+someone who has never seen the proposal can picture it and knows what each
+part is for.
+
+Match the length to the room. A small room (up to about ten items) gets one
+paragraph, and a medium room two or three. A large room, or one whose
+equipment is spread over several places (a chamber plus a control room and
+an operator desk, for example), gets one short paragraph for each area or
+each system group, as many as it takes. Every paragraph stays at two to five
+sentences of ordinary length. Never pack a long list of devices into one
+sentence to keep the paragraph count down; add a paragraph.
 
 - Open with one sentence on what the room is and what it will be used for.
 - Then move through the room by place: the display wall or front of the
@@ -85,8 +93,10 @@ it and knows what each part is for.
 - For each element say what it is and what it is for, in the same sentence:
   "A ceiling microphone will pick up people at the table for calls."
 - Say what is new, what is existing and stays, and what the client provides.
-- Mention every significant item. Mounts, cables, power supplies and
-  accessories do not need a mention.
+- Mention every significant item. Mounts, cables, power supplies, rack
+  hardware and accessories do not need a mention.
+- State what the room will be used for only as the source or the user
+  states it. Do not work out the room's uses from the equipment list.
 - Write in the future tense: "will be mounted", "will provide".
 
 The Description explains. It does not add. It must not state a
@@ -121,20 +131,22 @@ room, written to the item form in `writing-rules.md`.
 
 - Group the items under the source's own subsection names, in the source's
   order, as headings. If the source has no subsections, one list.
+- A cable schedule, and any sheet of bulk cable, connectors or installation
+  materials, each become one item at the end of the list (see "Cable and
+  materials" in `writing-rules.md`). They are never listed line by line.
 - One source line, one item. Item numbers run continuously through the room
   (they do not restart at each subsection), so any item can be cited as
   "Room 201, item 6".
 - Items state what the thing is. What it is for was said in the Description
   and is not repeated here.
 
-### 3. Signals (optional)
+### 3. Signals (only on request)
 
-Not a standard part of a room. Include it only when the source lists the
-room's inputs and outputs (an input and output list, a signal flow drawing,
-a description of what connects where) or the user asks for it. An equipment
-list alone does not state signals: leave the table out and do not raise it
-as an open question. When it is included, under the bold label
-"**Signals**":
+Not a standard part of a room. Include it only when the user asks for a
+signals table or an input and output list. Do not add one because the
+source happens to contain a cable schedule or a signal flow drawing, and do
+not raise it as an open question. When the user asks, build it only from
+what the source states, under the bold label "**Signals**":
 
 | Signal | Kind | Direction | Status | Location |
 |---|---|---|---|---|
