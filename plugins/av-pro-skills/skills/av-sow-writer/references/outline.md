@@ -132,8 +132,9 @@ room, written to the item form in `writing-rules.md`.
 - Group the items under the source's own subsection names, in the source's
   order, as headings. If the source has no subsections, one list.
 - A cable schedule, and any sheet of bulk cable, connectors or installation
-  materials, each become one item at the end of the list (see "Cable and
-  materials" in `writing-rules.md`). They are never listed line by line.
+  materials, each become one item at the end of the list, under a heading
+  named for the sheet (see "Cable and materials" in `writing-rules.md`).
+  They are never listed line by line.
 - One source line, one item. Item numbers run continuously through the room
   (they do not restart at each subsection), so any item can be cited as
   "Room 201, item 6".
