@@ -5,13 +5,13 @@ Writes the scope of work (SOW) an AV integrator attaches to a proposal.
 Give it a proposal or equipment list grouped by room, your company name and
 the client. It returns:
 
-- a project overview in plain language
-- the scope room by room, in the proposal's own order, every item starting
-  with a clear action label (Furnish and install, Install, Re-use, Relocate,
-  Remove, Configure) and described without model numbers
-- a signals table for rooms that need one
-- a responsibilities table: who does the power, network, accounts and other
-  surrounding work
+- an executive summary in plain language
+- for each room, in the proposal's own order: a short description a client
+  can read straight through, then a numbered equipment and work list in
+  which every item starts with a clear action label (Furnish and install,
+  Install, Re-use, Relocate, Remove, Configure) and has no model numbers
+- infrastructure considerations: what the rooms need from the building, and
+  a table of who provides the power, network and other surrounding work
 - assumptions and exclusions
 - a separate list of open questions for anything the source did not say
 
@@ -25,9 +25,9 @@ same rules.
 |---|---|
 | `SKILL.md` | The steps Claude follows |
 | `references/outline.md` | Section order and what each section holds |
-| `references/writing-rules.md` | Item form, action labels, words to avoid, style |
+| `references/writing-rules.md` | How to write the narrative, item form, action labels, words to avoid |
 | `references/equipment-specs.md` | Which specifications to state for each kind of equipment |
-| `references/responsibilities.md` | Topics and typical lines for responsibilities, assumptions and exclusions |
+| `references/responsibilities.md` | Infrastructure topics, and typical lines for responsibilities, assumptions and exclusions |
 | `references/checklist.md` | The checks run on every draft |
 
 ## Sample
@@ -85,126 +85,132 @@ goes back to the client.
 
 ### Output
 
-The output below is what the skill produced for that input, with the open
-questions shortened for this page.
+The output below is based on what the skill produced for that input, edited
+to match the current rules.
 
 ---
 
 # Scope of Work
 
-Tannery Row Partners, second floor meeting room refresh, 40 Tannery Row
+## Executive Summary
 
-## Project Overview
+Tannery Row Partners is refreshing two meeting rooms on the second floor of 40 Tannery Row: Room 201, a conference room that seats twelve, and Room 204, a huddle room that seats four. When the work is finished, the client wants both rooms to run Microsoft Teams the same way, and wants people to be able to share a laptop without hunting for cables.
 
-Tannery Row Partners is refreshing two meeting rooms on the second floor of 40 Tannery Row: a 12-seat conference room (Room 201) and a 4-seat huddle room (Room 204). The client wants both rooms to run Microsoft Teams meetings the same way, and wants people to share a laptop screen without hunting for cables.
+This scope of work is based on the Maple Fork AV proposal for the two rooms and on the notes from sales that accompany it. The scope covers the new equipment listed for each room, its installation, and the existing and client-provided items that will be re-used or installed. Each room is described below, followed by the building work the systems depend on and the assumptions and exclusions.
 
-In Room 201, people will hold Microsoft Teams Rooms meetings on a new 75-inch display with a video bar camera, ceiling microphone and ceiling loudspeakers, start them from a tabletop touch controller, and share a laptop wirelessly or over the existing table cable. In Room 204, people will join video meetings from the client's room computer using a new video bar on the existing 55-inch display, and share a laptop wirelessly.
-
-## Scope by Room
+## System Descriptions
 
 ### Room 201 - Conference Room
 
-Purpose: Microsoft Teams Rooms meetings and laptop presentation for up to 12 people.
+**Description**
+
+Room 201 is a conference room for up to twelve people and will be used for meetings and Microsoft Teams Rooms video calls. On the display wall, a new 75-inch display on a tilting wall mount will replace the existing 55-inch display, which goes back to the client. Below the new display, a Microsoft Teams Rooms video bar will be mounted. Its 4K camera frames the people in the room automatically, and it has built-in loudspeakers. A 10-inch tabletop touch controller comes in the same kit.
+
+People will share a laptop without a cable by plugging in one of two USB-C wireless presentation transmitters. The existing HDMI cable at the table, which the client owns, will remain in place. A ceiling array microphone with built-in echo cancellation and four ceiling loudspeakers will be installed. Behind the display, an audio processor will handle echo cancellation and mixing. A two-channel amplifier, powered over the network, completes the audio equipment.
+
+**Equipment and work**
 
 Maple Fork AV will:
 
 #### Displays and Mounts
 
-1. **Furnish and install** (1) black, 75-inch, 3840x2160, 16:9 commercial display rated for 16 hours a day, 7 days a week. Replaces the existing 55-inch display, which is returned to the client.
+1. **Furnish and install** (1) black, 75-inch, 3840x2160, 16:9 commercial display rated for 16 hours a day, 7 days a week. Replaces the existing 55-inch display, which goes back to the client.
 2. **Furnish and install** (1) tilting wall mount for the 75-inch display.
 
 #### Conferencing
 
-3. **Furnish and install** (1) Microsoft Teams Rooms video bar kit, made up of:
-   - a. (1) black video bar with a 4K camera with auto-framing and built-in loudspeakers, mounted below the display. The camera keeps the people in the room framed without anyone adjusting it.
-   - b. (1) black, 10-inch tabletop touch controller, powered over the network (Power over Ethernet, PoE).
+3. **Furnish and install** (1) Microsoft Teams Rooms video bar kit, consisting of:
+   - a. black video bar with a 4K camera with automatic framing and built-in loudspeakers, mounted below the display.
+   - b. black, 10-inch tabletop touch controller, powered by Power over Ethernet (PoE).
 
 #### Video Sources and Distribution
 
-4. **Furnish and install** (1) wireless presentation receiver with (2) USB-C transmitters. A guest plugs a transmitter into a laptop to share its screen.
-5. **Re-use** (1) existing HDMI cable at the table.
+4. **Furnish and install** (1) wireless presentation receiver with (2) USB-C transmitters.
+5. **Re-use** (1) existing, client-owned HDMI cable at the table.
 
 #### Audio System
 
-6. **Furnish and install** (1) white, 24"x24" ceiling array microphone with built-in echo cancellation and Dante® network audio. It picks up the room without microphones on the table.
-7. **Furnish and install** (1) audio processor with 8 Dante inputs and 8 Dante outputs, performing echo cancellation and mixing, mounted behind the display.
+6. **Furnish and install** (1) white, 24"x24" ceiling tile array microphone with built-in echo cancellation and Dante network audio.
+7. **Furnish and install** (1) audio processor with 8 Dante network audio inputs and 8 Dante network audio outputs, performing echo cancellation and mixing, behind the display.
 8. **Furnish and install** (4) white, 6.5-inch in-ceiling loudspeakers.
-9. **Furnish and install** (1) 2-channel amplifier powered by PoE+.
-
-#### Signals
-
-| Signal | Kind | Direction | Status | Location or connection |
-|---|---|---|---|---|
-| Wireless presentation | Video | In | New | (2) USB-C transmitters to the receiver |
-| Table HDMI | Video | In | Existing | Cable at table |
-| Ceiling array microphone | Audio | In | New | Dante |
-| In-ceiling loudspeakers | Audio | Out | New | Through the new amplifier |
+9. **Furnish and install** (1) 2-channel amplifier powered by PoE+ (the higher-power version of PoE).
 
 ### Room 204 - Huddle Room
 
-Purpose: video meetings and laptop presentation for up to 4 people.
+**Description**
+
+Room 204 is a huddle room for up to four people and will be used for small meetings and calls. The existing 55-inch display, which the client owns, will stay in place, and a new all-in-one video bar will be mounted on top of it. Behind the display, Maple Fork AV will install a computer supplied by the client, which people will use with a wireless keyboard and mouse that the client also provides. To share a laptop without a cable, people will plug in one of two USB-C wireless presentation transmitters.
+
+**Equipment and work**
 
 Maple Fork AV will:
 
 #### Displays and Mounts
 
-1. **Re-use** (1) existing 55-inch display in its current position.
+1. **Re-use** (1) existing, client-owned 55-inch display.
 
 #### Conferencing
 
 2. **Furnish and install** (1) black all-in-one video bar, mounted on top of the display.
-3. **Install** (1) owner furnished equipment (OFE) computer behind the display, with (1) OFE wireless keyboard and mouse.
+3. **Install** (1) owner furnished equipment (OFE) computer behind the display, with an OFE wireless keyboard and mouse.
 
 #### Video Sources and Distribution
 
-4. **Furnish and install** (1) wireless presentation receiver with (2) USB-C transmitters. A guest plugs a transmitter into a laptop to share its screen.
+4. **Furnish and install** (1) wireless presentation receiver with (2) USB-C transmitters.
 
-## Responsibilities
+## Infrastructure Considerations
+
+The new 75-inch display in Room 201 needs a power outlet behind it, which the client's electrician will add. In the same room, the touch controller is powered by Power over Ethernet (PoE), meaning it takes its power through its network cable, and the amplifier is powered the same way using PoE+.
+
+The client's IT team runs the network and will provide the network switch ports for the AV equipment.
+
+**Responsibilities**
 
 | Task | Responsible | Needed by |
 |---|---|---|
-| Power outlet behind the 75-inch display in Room 201 | Client's electrician | Before installation |
-| Network switch ports for the AV devices in Rooms 201 and 204 | Client IT | Before installation |
-| Computer, wireless keyboard and mouse for Room 204 (OFE) | Client | Before installation |
-| Return of the existing 55-inch display from Room 201 to the client | Maple Fork AV | During installation |
+| Add a power outlet behind the new 75-inch display in Room 201 | Client's electrician | Before the display is installed |
+| Provide network switch ports for the AV equipment | Client IT | |
+| Supply the OFE computer, wireless keyboard and mouse for Room 204 | Client | Before installation |
 
 ## Assumptions and Exclusions
 
-### Assumptions
+**Assumptions**
 
-1. The existing items that are re-used (the 55-inch display in Room 204 and the HDMI cable at the Room 201 table) are in working order. Faults found will be reported to the client.
-2. The OFE computer, wireless keyboard and mouse for Room 204 will be delivered in working order before installation.
+1. Existing equipment that is re-used (the 55-inch display in Room 204 and the HDMI cable in Room 201) is in working order. Faults found will be reported to the client.
+2. Owner furnished equipment will be delivered in working order before installation.
 3. Work will take place during normal weekday working hours.
-4. The Room 201 ceiling is accessible at the microphone and loudspeaker locations.
-5. The equipment list may change after notice to proceed if a site visit finds different device locations or cable routes.
+4. Ceilings at device locations in Room 201 are accessible.
 
-### Exclusions
+**Exclusions**
 
-1. Repair or replacement of OFE or existing equipment.
-2. Installing, configuring or updating software on the Room 204 computer.
-3. Electrical power and outlets, conduit and structural backing.
+1. Repair or replacement of owner furnished or existing equipment.
+2. Installing, configuring or updating software on client computers.
+3. Electrical power, conduit and structural backing.
 4. Patching and painting.
 5. Network switches and network cabling outside the AV equipment locations.
 
 ---
 
-**Open questions** (not part of the SOW)
+**Open questions**
 
-1. Room 201: where do the wireless presentation receiver and the table HDMI cable connect (display, video bar or another input)?
-2. Room 201: how do the video bar, audio processor and ceiling microphone connect to each other, and which loudspeakers play the far end of a call: the bar's own, the ceiling loudspeakers, or both?
-3. Room 201 amplifier: power per channel, output type and mounting location are not stated.
-4. Room 201: which devices need PoE, and at what wattage? Client IT needs this to provide the right ports.
-5. Room 201: what should the touch controller do beyond starting meetings (volume, source selection)? A Controls list will be added once confirmed.
-6. Room 204: the client wants both rooms to run Teams the same way, but Room 201 is a Teams Rooms kit and Room 204 is a computer with a video bar. Is that difference accepted, and who sets up Teams on the computer?
-7. Room 204: what is built into the video bar, how does it connect to the computer, and how does a user switch between the computer and a laptop?
-8. Both rooms: who provides network cable to each device, and who provides the Teams licenses and room accounts?
-9. Both rooms: who provides power at the device locations other than the 75-inch display?
-10. Are there access, badge or after-hours requirements, and is training wanted?
+These are not part of the SOW. Each answer could change the scope, the price or who does the work.
 
-**Lines to review** (these came from the skill's typical lines, not from the proposal; keep or strike each one)
+1. **Room 204 and Microsoft Teams.** The client wants both rooms to run Teams the same way, but the proposal names Microsoft Teams Rooms only for Room 201. For Room 204 it lists a video bar with no platform stated and a client computer. Is Room 204 meant to be a Teams Rooms room? If so, what platform does the video bar run, is the client computer a Teams Rooms computer, and does Room 204 need a touch controller like Room 201?
+2. **Room 204 video bar.** What is built into the video bar (camera, microphones, loudspeakers), and what is its field of view? How do the video bar and the client computer connect to each other and to the display?
+3. **Wireless presentation receivers.** In each room, what does the receiver connect to (the display, the video bar or the computer), and where is it mounted?
+4. **Existing HDMI cable in Room 201.** What does the cable at the table connect to at its other end, and should it connect to the new system?
+5. **Room 201 audio.** Which loudspeakers will carry call audio, the video bar's or the four ceiling loudspeakers? How do the ceiling microphone, audio processor, amplifier and video bar connect? Where does the amplifier mount, and what are its power per channel and output type and the loudspeakers' power or tap setting?
+6. **Network.** How many ports are needed, and do they need PoE or PoE+ at a stated wattage? Who runs network cable from the client's switch to each device location, and who sets the network addresses and network segments for the AV devices, including the Dante network audio devices?
+7. **Teams licenses and accounts.** Who provides the Microsoft Teams Rooms licenses and room accounts, and who signs the room systems in?
+8. **Setup and programming.** The proposal lists no configuration work. Is Maple Fork AV setting up the audio processor, the Teams Rooms system and the wireless presentation receivers, and is any training or handover included?
+9. **Returning the 55-inch display from Room 201.** Who takes it down, when, and where in the building should it go?
 
-- Assumptions 1 to 5.
-- Exclusions 1, 2, 4 and 5, and the conduit and backing part of exclusion 3.
+**Lines to review**
+
+These assumptions and exclusions came from the standard typical lines, not from the proposal or the sales notes. Keep or strike each one.
+
+- Assumptions 1, 2, 3 and 4.
+- Exclusions 1, 2, 3, 4 and 5. Exclusion 3 also covers the wall backing for the 75-inch display mount, exclusion 4 covers patching and painting where the 55-inch display comes off the wall, and exclusion 2 matters if the Room 204 computer needs Teams software.
 
 ---
 
@@ -214,6 +220,3 @@ Maple Fork AV will:
   goes to a client.
 - The skill writes scope only. Prices, payment terms, warranty terms and
   contract language stay in your proposal and contract.
-- Dante® is a registered trademark of Audinate Pty Ltd. It is named here only
-  to describe a network audio connection. This project is not affiliated
-  with or endorsed by Audinate or any other manufacturer.

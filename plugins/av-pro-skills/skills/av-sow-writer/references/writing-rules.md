@@ -4,8 +4,9 @@
 
 ## The five rules that matter most
 
-1. Every scope item starts with an action label that says who supplies the
-   item and what happens to it.
+1. Prose first, list second. The client reads the narrative; the list is the
+   record. Every list item starts with an action label that says who
+   supplies the item and what happens to it.
 2. Describe equipment by what it is, not by part number. Brand names are
    allowed. Model numbers and part numbers never appear.
 3. Rooms, subsections and items follow the source's order and names, so the
@@ -14,13 +15,47 @@
    questions.
 5. No vague scope words (see "Words that cause disputes").
 
-## Item form
+## Narrative sections
 
-Each room opens its scope with the line "`<Company>` will:" and the items
-below it complete that sentence.
+The Executive Summary, each room's Description and the Infrastructure
+Considerations narrative are prose. They are what a client actually reads.
+
+- Full sentences in short paragraphs. No bullets inside the narrative.
+- Third person, future tense: "`<Company>` will install", "A ceiling
+  microphone will pick up", "The existing display will remain".
+- Organize a room's Description by place in the room, front to back or
+  wall, table, ceiling, equipment location. Pair each thing with its
+  purpose in the same sentence.
+- Plain words a facilities manager would use. Use a technical term only
+  when the client will meet it again, and say what it means the first time.
+- Describe equipment generically: "a 75-inch display", "a ceiling
+  microphone". Full specifications belong in the Equipment and work list.
+- Counts in the narrative are written as words or plain numerals ("four
+  ceiling loudspeakers") and must match the list.
+- The narrative explains what the list contains. It never contains anything
+  the list and the source do not. No connections, signal paths, placements
+  or capabilities the source does not state.
+- Two to five sentences per paragraph. A small room needs one paragraph.
+
+Example of the form (invented room; do not reuse its details):
 
 ```text
-N. **Action label** (qty) color, specifications, generic equipment type[, mounting or location]. [What it replaces.] [What it does for the user.]
+The boardroom will be used for presentations and video calls with up to
+sixteen people. An 86-inch display will be mounted on the front wall in
+place of the existing projector and screen, with a camera below it to show
+the people at the table to the far end of a call. Two microphones in the
+ceiling will pick up everyone at the table, so nothing needs to sit on the
+table itself. The existing ceiling loudspeakers will remain in use. A touch
+panel on the table will start calls and adjust the volume.
+```
+
+## Item form
+
+Each room's Equipment and work list opens with the line "`<Company>`
+will:" and the items below it complete that sentence.
+
+```text
+N. **Action label** (qty) color, specifications, generic equipment type[, mounting or location]. [What it replaces.]
 ```
 
 Quantity is a numeral in parentheses, including (1).
@@ -42,7 +77,7 @@ Examples of the form:
 
 ```text
 1. **Furnish and install** (1) black, 86-inch, 3840x2160, 16:9 commercial display rated for 16 hours a day, on a fixed wall mount. Replaces the existing projector and screen.
-2. **Furnish and install** (2) white, 24"x24" ceiling array microphones with built-in echo cancellation, laid into the ceiling grid. These pick up every seat without microphones on the table.
+2. **Furnish and install** (2) white, 24"x24" ceiling array microphones with built-in echo cancellation.
 3. **Install** (1) owner furnished (OFE) computer behind the display.
 4. **Remove** the existing ceiling projector and return it to the client.
 ```
@@ -68,16 +103,17 @@ or a brand the client has standardized on.
 
 ## Saying what an item does
 
-After the description, one short sentence may say what the item is for or
-who benefits. Rules:
+What an item is for belongs in the room's Description, not in the list. The
+list item states what the thing is and, when it replaces something, what:
+"Replaces the existing display."
 
-- Not every item needs one. Mounts, cables and amplifiers rarely do.
-- It must not add a feature, a specification or a connection the source does
-  not state.
+Wherever purpose is stated:
+
+- It must not add a feature, a specification, a mounting method or a
+  connection the source does not state. The examples in this file show the
+  form only; never carry a detail from an example into a real SOW.
 - Write it for the person using the room, not for a technician.
 - Do not open two neighbouring sentences the same way.
-
-When an item replaces something, say what: "Replaces the existing display."
 
 ## Words that cause disputes
 
@@ -111,7 +147,7 @@ These words hide scope. Do not use them. Say the specific thing instead.
 
 - Scope items are numbered. Sub-items are lettered (a, b, c).
 - Tables are used for Signals and Responsibilities. Everything else is
-  sentences and lists.
+  paragraphs and lists.
 - Use one name for one thing throughout. Do not switch between "touch panel"
   and "touch controller" for the same device.
 - Capitalize proper names and sentence starts only: "ceiling array

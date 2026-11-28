@@ -1,14 +1,15 @@
 ---
 name: av-sow-writer
-description: Writes an audiovisual (AV) scope of work from a proposal, equipment list or room notes. Produces a project overview, room-by-room scope items with clear action labels and no model numbers, signal tables, a responsibilities table, assumptions and exclusions, and a list of open questions. Use when someone asks for an AV scope of work, SOW, system description or scope narrative for an AV integration project, or wants an existing AV SOW rewritten or checked.
+description: Writes an audiovisual (AV) scope of work from a proposal, equipment list or room notes. Produces an executive summary, a plain-language description of each room followed by a numbered equipment and work list with no model numbers, infrastructure considerations with a responsibilities table, assumptions and exclusions, and a list of open questions. Use when someone asks for an AV scope of work, SOW, system description or scope narrative for an AV integration project, or wants an existing AV SOW rewritten or checked.
 ---
 
 # AV scope of work writer
 
 Write the scope of work (SOW) an AV integrator attaches to a proposal. The
-reader is a client or reviewer with the proposal open beside it, so the SOW
-follows the proposal room by room and line by line, in plain technical
-language, with no model numbers and no vague scope words.
+SOW has two readers. A client reads the prose (the executive summary and the
+description of each room) to understand what they are getting and why. A
+reviewer checks each room's numbered list against the proposal line by line.
+Both parts use plain language, no model numbers and no vague scope words.
 
 The SOW is written in the user's own company name and for their real client
 and project. Use the names they give you.
@@ -59,12 +60,17 @@ reorder, merge or rename anything in it.
 
 ## Step 3: Write
 
-- `references/writing-rules.md`: the item form, the six action labels, the
-  words to avoid, and style.
+- `references/writing-rules.md`: how to write the narrative, the item form,
+  the six action labels, the words to avoid, and style.
 - `references/equipment-specs.md`: which specifications each kind of
-  equipment needs.
-- `references/responsibilities.md`: how to build the Responsibilities table
-  and the Assumptions and Exclusions lists.
+  equipment needs in the list.
+- `references/responsibilities.md`: how to build Infrastructure
+  Considerations, the Responsibilities table and the Assumptions and
+  Exclusions lists.
+
+Write each room's Equipment and work list first, from the source. Then write
+its Description from that list, so the prose cannot contain anything the
+list does not.
 
 The SOW describes scope. Leave prices, payment terms, warranty terms and
 contract language to the proposal and the contract.
@@ -77,7 +83,7 @@ fails before showing it. Then deliver, in this order:
 1. The SOW in Markdown. If the user wants a Word file or PDF, produce the
    Markdown first, then convert it.
 2. **Open questions**, after the SOW and not part of it: missing
-   specifications, unclear signal paths, responsibilities nobody has been
+   specifications, unclear connections, responsibilities nobody has been
    assigned, and anything in the source that conflicts with itself. Keep it
    to questions whose answer would change the scope, the price or who does
    the work. Merge related gaps into one question and aim for twelve or
