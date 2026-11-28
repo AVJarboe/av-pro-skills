@@ -34,21 +34,24 @@ that can be checked against the proposal line by line.
 
 ## Executive Summary
 
-Two to four short paragraphs covering the four jobs below, in this order.
-Leave a job out if the source gives nothing for it. When a job needs only
-one sentence, join it to the paragraph before or after it; do not leave a
-string of one-sentence paragraphs.
+Two to four short paragraphs, written for the client, about the place and
+what it will have. It is not a description of the paperwork.
 
-1. **The project.** Who the client is, where the work is, which rooms are
-   involved and what they are used for.
-2. **The goal.** What the client wants to be able to do when the work is
-   finished, in the client's own terms.
-3. **The basis.** What this scope of work is based on: the proposal (with
-   its number, revision or date if given), site visits and discussions with
-   the client, as far as the source says.
-4. **What is included and what comes next.** In a sentence or two, what the
-   scope covers (equipment, installation, the rooms) and any next step the
-   source states, such as a site survey or a layout approval.
+1. **The project.** Who the client is, where the work is and which rooms or
+   areas are involved. This comes first.
+2. **What the rooms will have.** In plain words, the main things being
+   provided and what the client asked for, as far as the source says. One
+   short paragraph for a small job, one per major area for a large one.
+3. **Who is doing it and on what basis.** One sentence: the company is
+   providing this scope based on the client's bill of materials or
+   proposal. Name the document once ("the bill of materials, Rev A"). Do not
+   list its sheets or tabs, and do not explain how its quantities were
+   worked out.
+4. **What comes next.** Only if the source states a next step, such as a
+   site survey or a layout approval. One sentence.
+
+Keep procedure out of the summary. Field verification, ordering conditions
+and anything that begins "before ordering" belong in Assumptions, not here.
 
 No equipment lists, signal lists or specifications here. A screen size or a
 platform name is as detailed as it gets.
