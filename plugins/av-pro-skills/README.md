@@ -10,15 +10,15 @@ contractor. Vendor neutral. Not control-system code generation.
 
 | Skill | What it produces |
 |---|---|
-| [`av-sow-writer`](skills/av-sow-writer/) | A scope of work from a proposal or equipment list: executive summary, a plain-language description and numbered equipment list for each room with no model numbers, infrastructure considerations with a responsibilities table and assumptions and exclusions |
+| [`av-sow-writer`](skills/av-sow-writer/) | A scope of work built from a bill of materials: executive summary, a plain-language description and numbered equipment list for each room with no model numbers, infrastructure considerations with a responsibilities table and assumptions and exclusions |
 
 More skills are planned. A skill appears here only when it is finished.
 
 ## How to use it
 
 After installing, ask Claude for what you need in plain words, for example
-"write the scope of work for this proposal" with the proposal pasted in or
-attached. Claude loads the matching skill on its own.
+"write the scope of work for this bill of materials" with the bill of
+materials pasted in or attached. Claude loads the matching skill on its own.
 
 ## What this plugin runs, sends and stores
 
