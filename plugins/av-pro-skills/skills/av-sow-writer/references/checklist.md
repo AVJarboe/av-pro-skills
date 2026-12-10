@@ -17,8 +17,13 @@ Fix the draft until every line passes.
 ## Structure
 
 - [ ] Sections are in outline order, with no empty headings.
-- [ ] The Executive Summary is two to four short paragraphs with no
+- [ ] The Executive Summary follows the outline order (client and project,
+      areas included, who prepared it, what is included with it, next
+      steps), leaves out any part the source does not give, and has no
       equipment list.
+- [ ] The sentence on who prepared the SOW is one plain line. It names no
+      sheets, tabs or revisions and does not explain how quantities were
+      worked out.
 - [ ] Each room has a prose Description followed by a numbered Equipment and
       work list whose item numbers run continuously.
 - [ ] Description paragraphs are two to five short sentences; a large room
