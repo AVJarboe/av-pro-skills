@@ -6,17 +6,14 @@ they do not apply; never include an empty heading.
 ```text
 Scope of Work
   Executive Summary
-  Project-Wide Standards             (optional)
   System Descriptions
     <Room or location 1, named as in the source>
       Description                    (narrative paragraphs)
       Equipment and work             (numbered list under the source's subsections)
       Signals table                  (only when the user asks for one)
-      Controls list                  (only when functions are stated)
     <Room or location 2>
       ...
   Options                            (optional)
-  Service and Support                (optional)
   Infrastructure Considerations
   Assumptions and Exclusions
 ```
@@ -34,39 +31,28 @@ that can be checked against the proposal line by line.
 
 ## Executive Summary
 
-Two to four short paragraphs, written for the client, about the place and
-what it will have. It is not a description of the paperwork.
+Short paragraphs, written for the client, in the order below. Each is one
+to three sentences. Leave out a paragraph the user and the source give
+nothing for.
 
-1. **The project.** Who the client is, where the work is and which rooms or
-   areas are involved. This comes first.
-2. **What the rooms will have.** In plain words, the main things being
-   provided and what the client asked for, as far as the source says. One
-   short paragraph for a small job, one per major area for a large one.
-3. **Who is doing it and on what basis.** One sentence: the company is
-   providing this scope based on the client's bill of materials or
-   proposal. Name the document once ("the bill of materials, Rev A"). Do not
-   list its sheets or tabs, and do not explain how its quantities were
-   worked out.
-4. **What comes next.** Only if the source states a next step, such as a
-   site survey or a layout approval. One sentence.
+1. **The client and the project.** Who the client is, and what they are
+   building or changing, and where.
+2. **The areas included.** Which rooms or areas this scope covers, named as
+   in the bill of materials, with a plain phrase on what each one gets. A
+   screen size or a platform name is as detailed as it gets. For more than
+   about six rooms, use a short table instead: Room, What it gets.
+3. **Who prepared it.** One plain sentence: "`<Company>` prepared this scope
+   of work from the project's bill of materials." Do not name sheets, tabs
+   or revisions, and do not explain how quantities were worked out.
+4. **What is included with it.** One sentence naming the drawings, budget
+   or other documents that go out with the SOW, only when the user or the
+   source says they are included.
+5. **Next steps.** Only when the user or the source states them, such as a
+   design review, a site survey or an approval. One or two sentences.
 
-Keep procedure out of the summary. Field verification, ordering conditions
-and anything that begins "before ordering" belong in Assumptions, not here.
-
-No equipment lists, signal lists or specifications here. A screen size or a
-platform name is as detailed as it gets.
-
-For more than about six rooms, add a short table after paragraph 2: Room,
-What changes.
-
-## Project-Wide Standards (optional)
-
-Use when rooms share equipment (a central rack, networked video or audio
-between rooms) or when roughly ten or more rooms are built to a common
-design. A numbered list of the decisions that apply everywhere, such as the
-conferencing platform, how video and audio are distributed, how rooms are
-controlled, and how devices connect to the network. Each room can then refer
-back to it instead of repeating it.
+No equipment lists, signal lists or specifications here. Keep procedure
+out: field verification, ordering conditions and anything that begins
+"before ordering" belong in Assumptions.
 
 ## System Descriptions
 
@@ -145,29 +131,20 @@ room, written to the item form in `writing-rules.md`.
 
 ### 3. Signals (only on request)
 
-Not a standard part of a room. Include it only when the user asks for a
-signals table or an input and output list. When the user asks, build it only
-from what the source states, under the bold label "**Signals**":
+Not part of a room unless the user asks for a signals table or an input and
+output list. When asked, build it only from what the bill of materials
+states, under the bold label "**Signals**":
 
 | Signal | Kind | Direction | Status | Location |
 |---|---|---|---|---|
-| Table HDMI | Video | In | Existing | At the table |
 
 Kind is Video or Audio. Direction is In or Out. Status is New, Existing or
-OFE (owner furnished equipment). Location is where the source or destination
-physically is, or "Not stated". The table lists what goes in and what comes
-out. It never says which device a signal feeds or passes through unless the
-source says so in those terms.
-
-### 4. Controls (optional)
-
-Include only when the source or the user states what the control panel or
-keypad does. Under the bold label "**Controls**", a lettered list of what a
-user can do from it. If the source names a panel but not its functions,
-leave the list out.
+OFE. Location is where the signal is in the room, or "Not stated". Never
+say which device a signal feeds or passes through unless the source says
+so.
 
 The only headings inside a room are the source's own subsections.
-"Equipment and work", "Signals" and "Controls" are bold labels.
+"Description", "Equipment and work" and "Signals" are bold labels.
 
 A single-room project uses the same structure under one room heading.
 
@@ -179,13 +156,6 @@ option, each stating:
 a. what it changes, citing the room and item number it replaces or adds to
 b. what stays the same
 c. the changed items, written in item form
-
-## Service and Support (optional)
-
-Include only when the source includes a service plan or support terms.
-Numbered items restating what the source gives: what is covered, how often
-visits happen, and how fast the response is. Add nothing the source does not
-state.
 
 ## Infrastructure Considerations
 
