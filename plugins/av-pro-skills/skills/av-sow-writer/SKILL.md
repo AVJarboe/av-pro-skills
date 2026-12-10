@@ -5,8 +5,11 @@ description: Writes an audiovisual (AV) scope of work from a bill of materials, 
 
 # AV scope of work writer
 
-Write the scope of work (SOW) an AV integrator attaches to a proposal,
-working from the bill of materials or equipment list the user gives you.
+Write the scope of work (SOW) an AV integrator attaches to a proposal.
+The scope is written from the bill of materials: every room, item and
+quantity in the SOW comes from it. A proposal or plain equipment list is
+treated the same way. Below, "the source" means that bill of materials
+and any notes the user gives with it.
 
 The SOW has two readers. A client reads the prose (the executive summary and
 the description of each room) to understand what they are getting. A
@@ -25,7 +28,7 @@ responsibility, and never guess to fill a gap. Where the source contradicts
 itself, use the stated quantity and leave the conflicting detail out. A
 shorter SOW that is all true is the goal.
 
-## Step 1: Read the source
+## Step 1: Read the bill of materials
 
 Read all of it, including every sheet of a workbook. Take from it:
 
@@ -35,6 +38,8 @@ Read all of it, including every sheet of a workbook. Take from it:
 - every line: quantity, what the item is, where it goes, and whether the
   company supplies it, the owner supplies it, or it is existing
 - any notes on who does the surrounding work (power, network, pathways)
+- whether drawings, a budget or other documents go out with the SOW, and
+  any next step, if the user or the source says so
 
 A source for one large room grouped by system (video, audio, control) is one
 room with those groups as its subsections.
@@ -52,8 +57,9 @@ the source gives them, and `references/responsibilities.md` for the closing
 sections.
 
 For each room, write the Equipment and work list first, straight from the
-source. Then write the room's Description from that list, so the prose
-cannot contain anything the list does not.
+bill of materials. Then write the room's Description from that list, so the
+prose cannot contain anything the list does not. Signal or input and output
+lists are not part of a room unless the user asks for one.
 
 The SOW describes scope. Leave prices, payment terms, warranty terms and
 contract language to the proposal and the contract.

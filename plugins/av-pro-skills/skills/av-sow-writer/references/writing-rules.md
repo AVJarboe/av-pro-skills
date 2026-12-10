@@ -165,15 +165,14 @@ These words hide scope. Do not use them. Say the specific thing instead.
   item, including where the old one goes if the source says. Add a separate
   **Remove** item only when the source lists the removal on its own line.
 - Write "owner furnished equipment (OFE)" the first time, then "OFE".
-- Mark every OFE and every existing item wherever it appears, including in
-  the Signals table.
+- Mark every OFE and every existing item wherever it appears.
 - Only items `<Company>` supplies use "Furnish and install".
 
 ## Lists and style
 
 - Scope items are numbered. Sub-items are lettered (a, b, c).
-- Tables are used for Signals and Responsibilities. Everything else is
-  paragraphs and lists.
+- Tables are used for Responsibilities, and for Signals when the user asks
+  for one. Everything else is paragraphs and lists.
 - Use one name for one thing throughout. Do not switch between "touch panel"
   and "touch controller" for the same device.
 - Capitalize proper names and sentence starts only: "ceiling array
