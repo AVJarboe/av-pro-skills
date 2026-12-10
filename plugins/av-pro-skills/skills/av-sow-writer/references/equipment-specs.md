@@ -1,11 +1,13 @@
 # Specifications to state, by equipment type
 
-State each specification the source gives. A specification the source does
-not give is left out.
+State each specification the source gives, in the source's own terms. A
+specification the source does not give is left out, and one is never
+converted into another: a source that says "4K" gives "4K", not a pixel
+count.
 
 | Equipment | State these |
 |---|---|
-| Displays | Resolution in pixels (for example 3840x2160); diagonal size; aspect ratio; commercial duty rating where given (for example 16 hours a day, 7 days a week); bezel color; mounting method and mount type; touch capability if any |
+| Displays | Resolution, in pixels when the source gives pixels (for example 3840x2160); diagonal size; aspect ratio; commercial duty rating where given (for example 16 hours a day, 7 days a week); bezel color; mounting method and mount type; touch capability if any |
 | Projectors | Light output in lumens; native resolution in pixels; aspect ratio; light source if it is a reason for the change (laser replacing lamp); housing color; mounting method (ceiling mount, lift); lens details if notable (zoom, throw) |
 | Projection screens | Width and height; diagonal; aspect ratio; surface type; fixed, motorized or manual |
 | Cameras | Housing color; type (pan-tilt-zoom, auto-tracking, fixed); optical zoom; resolution if relevant; mounting location and method; key features (presets, auto-framing, tracking) |

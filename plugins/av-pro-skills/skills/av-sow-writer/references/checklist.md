@@ -6,13 +6,19 @@ Fix the draft until every line passes.
 
 - [ ] Every room in the source appears, in the source's order, under the
       source's name.
-- [ ] Each room's list is grouped under the source's own subsection names,
-      in the source's order, as `####` headings.
-- [ ] Every equipment line in the source is a list item, or an accessory
-      covered by its parent item.
-- [ ] Every quantity matches the source, in the list and in the prose.
+- [ ] Where the source has subsections, each room's list is grouped under
+      those names, in the source's order, as `####` headings. A room with
+      none is one list.
+- [ ] Every equipment line in the source is a list item, an accessory
+      covered by its parent item, or an existing item left in place and out
+      of service that the Description mentions.
+- [ ] Every quantity matches the source, in the list and in the prose. A
+      pack, pair or set is written as the source counts it.
 - [ ] Nothing is stated that the source does not state, apart from the
-      standard assumptions and exclusions.
+      ordinary purpose of a kind of equipment and the standard assumptions
+      and exclusions.
+- [ ] Specifications are in the source's terms, not converted ("4K" stays
+      "4K").
 
 ## Structure
 
@@ -41,13 +47,16 @@ Fix the draft until every line passes.
 - [ ] No sentence speculates ("may", "probably", "is likely to").
 - [ ] A room's uses are stated only as the source states them.
 - [ ] Every Responsibilities row is a task the source assigns to someone.
-- [ ] No exclusion contradicts a list item or a Responsibilities row.
+- [ ] No exclusion contradicts a list item or a Responsibilities row, and
+      no assumption contradicts the source (working hours, for example).
 
 ## List items and wording
 
 - [ ] Every item starts with one of the seven action labels, in bold.
-- [ ] Quantities are numerals in parentheses.
-- [ ] No model numbers or part numbers anywhere.
+- [ ] Every equipment item has a quantity as a numeral in parentheses.
+      Configure items have none.
+- [ ] No model numbers or part numbers anywhere. Drawing and schedule
+      numbers are allowed.
 - [ ] Owner furnished and existing items are marked.
 - [ ] None of the words in "Words that cause disputes" appears.
 - [ ] The same thing has the same name throughout.

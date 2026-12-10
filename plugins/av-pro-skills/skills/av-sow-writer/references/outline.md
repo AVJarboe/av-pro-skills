@@ -74,14 +74,18 @@ each system group, as many as it takes. Every paragraph stays at two to five
 sentences of ordinary length. Never pack a long list of devices into one
 sentence to keep the paragraph count down; add a paragraph.
 
-- Open with one sentence on what the room is and what it will be used for.
+- Open with one sentence on what the room is and, when the source or the
+  user states it, what it will be used for. When they do not, say what the
+  room is and stop.
 - Then move through the room by place: the display wall or front of the
   room, the table or seating, the ceiling, the rear or side walls, and where
   the equipment is housed. Use only locations the source states. Where the
   source gives no location for an item, describe it by what it does and do
   not place it.
 - For each element say what it is and what it is for, in the same sentence:
-  "A ceiling microphone will pick up people at the table for calls."
+  "A ceiling microphone will pick up people at the table for calls." The
+  purpose is the ordinary job of that kind of equipment or one the source
+  states (see "Saying what an item does" in `writing-rules.md`).
 - Say what is new, what is existing and stays, and what the client provides.
 - Mention every significant item. Mounts, cables, power supplies, rack
   hardware and accessories do not need a mention.
@@ -120,9 +124,10 @@ room, written to the item form in `writing-rules.md`.
 - Group the items under the source's own subsection names, in the source's
   order, as headings. If the source has no subsections, one list.
 - A cable schedule, and any sheet of bulk cable, connectors or installation
-  materials, each become one item at the end of the list, under a heading
-  named for the sheet (see "Cable and materials" in `writing-rules.md`).
-  They are never listed line by line.
+  materials, each become one item (see "Cable and materials" in
+  `writing-rules.md`). A separate sheet goes at the end of the list under a
+  heading named for the sheet; a line inside one of the source's subsections
+  stays where the source has it. They are never listed line by line.
 - One source line, one item. Item numbers run continuously through the room
   (they do not restart at each subsection), so any item can be cited as
   "Room 201, item 6".
