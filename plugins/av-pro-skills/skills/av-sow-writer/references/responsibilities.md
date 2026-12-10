@@ -40,7 +40,8 @@ IT, and nothing else.
 - **Task:** one task per row, specific to this project.
 - **Responsible:** `<Company>`, the client, the client's IT staff, the
   electrician or the named trade. Use the names the source uses ("City",
-  "City IT") and keep them the same throughout.
+  "City IT") and keep them the same throughout. Where the source says
+  "client" in one place and the client's name in another, use the name.
 - **Needed by:** only when the source gives the timing, or when the task
   plainly has to come first, such as power at a display before the display
   is installed. Otherwise blank.
@@ -68,7 +69,9 @@ Topics to look for in the source:
 ## Assumptions
 
 Conditions the scope and price depend on. Start with any the source states,
-then add the standard lines below that fit this project:
+then add the standard lines below that fit this project. Leave out a
+standard line the source contradicts: if the source says the work is after
+hours, line 3 is not used.
 
 1. Existing equipment that is re-used is in working order. Faults found will
    be reported to the client.
